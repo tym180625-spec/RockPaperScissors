@@ -1,0 +1,38 @@
+h1, p {
+    text-align: center;
+}
+
+#choices {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+img {
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 10px;
+    /* add shadow */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+img:hover {
+    /* add more shadow and scale the image over .3s on hover */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+    transform: scale(1.1);
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+#resetBtn {
+    display: block;
+    margin: 20px auto;
+}
+
+#result {
+    display: none;
+}
+
+
+
+
